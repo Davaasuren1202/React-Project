@@ -1,7 +1,7 @@
 const HeroSection = () => {
   return (
     <div className="w-[90%] m-auto">
-      <div className="flex  text-[#444748] py-12 gap-[100px]">
+      <div className="flex  text-[#444748] py-12 gap-25">
         <div className="">
           <p className="text-[11px]">
             <span className="text-[#A04028]">ARCHITECTURE & THOUGHT </span>—
@@ -23,18 +23,14 @@ const HeroSection = () => {
             </p>
           </div>
         </div>
-        <div className="w-[70%] text-[11px] flex flex-col gap-[10px] ">
-          <img
-            //   src="https://i.postimg.cc/BQCgJhZK/49ca73a086fe1454a13c0c297914d97293f18baf.jpg"
-            src="https://i.postimg.cc/T2B8r3n4/room.png"
-            alt=""
-          />
+        <div className="w-[80%] text-[11px] flex flex-col gap-2.5 ">
+          <img src="./room.png" alt="" />
           <p>Plate I. — Sanctuary of Saint-Pierre, Firminy.</p>
         </div>
       </div>
-      <div className="text-[11px] text-[#444748] flex justify-between border-b border-[#ECE8E0] py-[10px]">
+      <div className="text-[11px] text-[#444748] flex justify-between border-b border-[#ECE8E0] py-2.5">
         <p>INDEX CATEGORIES</p>
-        <div className="flex gap-[24px]">
+        <div className="flex gap-6">
           <p>ALL</p>
           <p>DESIGN SYSTEMS</p>
           <p>ARCHITECTURE</p>
