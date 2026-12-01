@@ -12,21 +12,11 @@ const Footer = () => {
         <div className="w-[30%] font-medium flex flex-col gap-2.5">
           <p>CURATED INQUIRIES</p>
           <div className="flex flex-wrap gap-2 text-[11px] font-semibold">
-            <div className="bg-[#E6E2DB] text-center p-1.5 rounded-sm">
-              Architectural Theory
-            </div>
-            <div className="bg-[#E6E2DB] text-center p-1.5 rounded-sm">
-              Continental Philosophy
-            </div>
-            <div className="bg-[#E6E2DB] text-center p-1.5 rounded-sm">
-              Print Culture
-            </div>
-            <div className="bg-[#E6E2DB] text-center p-1.5 rounded-sm">
-              Typography
-            </div>
-            <div className="bg-[#E6E2DB] text-center p-1.5 rounded-sm">
-              Spatial Poetics
-            </div>
+            <CuratedInquiry text="Architectural Theory" />
+            <CuratedInquiry text="Continental Philosophy" />
+            <CuratedInquiry text="Print Culture" />
+            <CuratedInquiry text="Typography" />
+            <CuratedInquiry text="Spatial Poetics" />
           </div>
         </div>
         <div className="w-[33%] flex flex-col gap-2.5">
@@ -39,7 +29,7 @@ const Footer = () => {
             <input
               type="email"
               placeholder="Your email address"
-              className="w-[72%] bg-white px-2.5 py-2.5 border mr-1.5 border-[#C4C7C7]"
+              className="w-[72%] bg-white px-2.5 py-2.5 border mr-1.5 border-[#C4C7C7] focus:outline-0"
             />
             <button className="bg-black text-white px-2.5 py-2 cursor-pointer hover:bg-[#A04028] active:bg-black">
               SUBSCRIBE
@@ -50,9 +40,9 @@ const Footer = () => {
       <div className="w-[90%] m-auto flex justify-between border-t border-[#ECE8E0] items-center py-10 font-semibold">
         <p>© 2025 The Monograph Publishing Group. All rights reserved.</p>
         <div className="flex gap-3">
-          <p className="cursor-pointer hover:text-[#A04028]">Colophon</p>
-          <p className="cursor-pointer hover:text-[#A04028]">Index</p>
-          <p className="cursor-pointer hover:text-[#A04028]">Syndication</p>
+          <FooterLink text="Colophon" />
+          <FooterLink text="Index" />
+          <FooterLink text="Syndication" />
         </div>
       </div>
     </div>
@@ -60,3 +50,15 @@ const Footer = () => {
 };
 
 export default Footer;
+
+const CuratedInquiry = (props) => {
+  return (
+    <div className="bg-[#E6E2DB] text-center p-1.5 rounded-sm">
+      {props.text}
+    </div>
+  );
+};
+
+const FooterLink = (props) => {
+  return <p className="cursor-pointer hover:text-[#A04028]">{props.text}</p>;
+};

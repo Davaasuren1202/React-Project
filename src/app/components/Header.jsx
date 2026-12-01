@@ -8,26 +8,13 @@ const Header = () => {
           </h2>
         </div>
         <div className="flex gap-3">
-          <p className="hover:text-[#A04028] hover:border-b cursor-pointer active:text-[#444748]">
-            ESSAYS
-          </p>
-          <p className="hover:text-[#A04028] hover:border-b cursor-pointer active:text-[#444748]">
-            ARCHIVE
-          </p>
-          <p className="hover:text-[#A04028] hover:border-b cursor-pointer active:text-[#444748]">
-            ABOUT
-          </p>
-          <p className="hover:text-[#A04028] hover:border-b cursor-pointer active:text-[#444748]">
-            NEWSLETTER
-          </p>
-          <p className="hover:text-[#A04028] hover:border-b cursor-pointer active:text-[#444748]">
-            SEARCH
-          </p>
+          <MenuItem text="ESSAYS" />
+          <MenuItem text="ARCHIVE" />
+          <MenuItem text="NEWSLETTER " />
+          <MenuItem text="SEARCH" />
         </div>
         <div>
-          <p className="cursor-pointer hover:text-[#A04028] hover:border-b active:text-[#444748]">
-            ACCOUNT
-          </p>
+          <MenuItem text="ACCOUNT" />
         </div>
       </div>
     </div>
@@ -35,3 +22,11 @@ const Header = () => {
 };
 
 export default Header;
+
+const MenuItem = (props) => {
+  return (
+    <p className="transition-transform duration-300 hover:scale-105 hover:text-[#A04028] cursor-pointer active:text-[#444748]">
+      {props.text}
+    </p>
+  );
+};

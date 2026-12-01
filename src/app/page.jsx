@@ -2,11 +2,12 @@ import Image from "next/image";
 import Header from "./components/Header";
 import Text from "./components/Text";
 import HeroSection from "./components/HeroSection";
+import Kind from "./components/Kind";
+import Curate from "./components/Curate";
 import IntroduceSection from "./components/IntroduceSection";
 import Intent from "./components/Intent";
 import Dispatch from "./components/Dispatch";
 import Footer from "./components/Footer";
-import Curate from "./components/Curate";
 
 export default function Home() {
   return (
@@ -14,6 +15,7 @@ export default function Home() {
       <Header />
       <Text />
       <HeroSection />
+      <Kind />
       <Curate />
       <div className="flex w-[90%] m-auto gap-4 border-b border-[#ECE8E0] pb-12">
         <IntroduceSection
