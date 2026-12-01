@@ -1,6 +1,6 @@
 const Footer = () => {
   return (
-    <div className="w-full border-t border-[#ECE8E0] mt-10 bg-[#f7f1e4] font-sans">
+    <div className="w-full border-t border-[#ECE8E0] mt-10npm bg-[#f7f1e4] font-sans">
       <div className="w-[90%] m-auto py-10 text-[14px] flex justify-between">
         <div className="w-[30%] flex flex-col gap-2.5">
           <h3 className="font-['Newsreader'] text-[22px]">The Monograph</h3>
