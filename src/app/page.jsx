@@ -11,7 +11,7 @@ import Footer from "./components/Footer";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-[#FDF9F1] m-auto p-0 h-full font-['Manrope'] max-w-7xl text-[#444748] text-[11px]">
+    <div className="min-w-screen min-h-screen bg-[#FDF9F1] m-auto p-0 h-full font-['Manrope'] text-[#444748] text-[11px]">
       <Header />
       <Text />
       <HeroSection />

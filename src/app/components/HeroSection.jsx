@@ -23,7 +23,7 @@ const HeroSection = () => {
             </p>
           </div>
         </div>
-        <div className="w-[80%] text-[11px] flex flex-col gap-2.5 ">
+        <div className="w-[70%] text-[11px] flex flex-col gap-2.5 ">
           <img src="./room.png" alt="" />
           <p>Plate I. — Sanctuary of Saint-Pierre, Firminy.</p>
         </div>
